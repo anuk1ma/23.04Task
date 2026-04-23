@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Практическая работа JavaScript</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 24px;
+      background: #f4f4f4;
+      color: #222;
+    }
+
+    h1,
+    h2 {
+      margin-bottom: 12px;
+    }
+
+    section {
+      background: #fff;
+      padding: 16px;
+      margin-bottom: 16px;
+      border-radius: 8px;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+    }
+
+    button {
+      margin: 6px 6px 6px 0;
+      padding: 8px 12px;
+      cursor: pointer;
+    }
+
+    input {
+      padding: 8px;
+      margin-right: 8px;
+    }
+
+    ul {
+      padding-left: 20px;
+    }
+  </style>
+</head>
+<body>
+  <h1>Практическая работа JavaScript</h1>
+
+  <section>
+    <h2>DOM задания</h2>
+
+    <p id="text">Текст для изменения цвета</p>
+    <button id="colorButton">Изменить цвет</button>
+
+    <div id="hideBlock">Этот блок можно скрыть</div>
+    <button id="hideButton">Скрыть элемент</button>
+
+    <div>
+      <input type="text" id="valueInput" placeholder="Введите текст">
+      <button id="showValueButton">Показать значение</button>
+      <p id="valueResult"></p>
+    </div>
+
+    <div>
+      <input type="text" id="listInput" placeholder="Новый элемент списка">
+      <button id="addItemButton">Добавить в список</button>
+      <ul id="list">
+        <li>Первый элемент</li>
+      </ul>
+    </div>
+  </section>
+
+  <section>
+    <h2>Результаты в консоли</h2>
+    <p>Откройте консоль браузера чтобы посмотреть выполнение функций</p>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
